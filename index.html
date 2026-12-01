@@ -70,6 +70,7 @@ h2{font-size:27px;margin:0 0 16px;color:#17221a}
 p{font-size:16px;line-height:1.65}
 .intro{max-width:950px}
 .slogan{display:inline-block;margin:12px 0 0;padding:10px 15px;border-left:5px solid var(--green);background:#effaf1;font-weight:bold;font-size:18px}
+.price-description{max-width:850px;margin:12px 0 0;color:#566159;font-size:16px;line-height:1.6}
 .details{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
 .detail{padding:20px;background:#f4f7f4;border:1px solid #e3eae4;border-radius:12px}
 .detail strong{font-size:16px}
@@ -153,9 +154,8 @@ footer{margin-top:20px;background:var(--black);color:#e7eee8;border-radius:18px;
     <h2 data-i18n="aboutTitle">AutoTrials — автозапчасти в Даугавпилсе</h2>
     <p class="intro" data-i18n="intro">Мы предлагаем автозапчасти и помощь в подборе необходимых деталей для вашего автомобиля. Принимаем заказы по телефону и через WhatsApp, Viber и Telegram. Обеспечиваем быструю обработку заказов и доставку в кратчайшие сроки.</p>
     <div class="slogan" data-i18n="slogan">Цены, которые приятно удивляют!</div>
-<p class="price-description">
-Наши клиенты уже убедились, что у нас можно приобрести автозапчасти по выгодным ценам. Мы ценим доверие каждого покупателя и стараемся предлагать качественные детали, хороший сервис и выгодные условия.
-</p>
+    <p class="price-description" data-i18n="priceDescription">Наши клиенты уже убедились, что у нас можно приобрести автозапчасти по действительно выгодным ценам. Мы ценим доверие каждого покупателя и стараемся предлагать качественные детали и отличный сервис.</p>
+
     <div class="details">
       <div class="detail"><strong data-i18n="address">📍 Адрес</strong><p>Muitas iela 3E, Daugavpils</p></div>
       <div class="detail"><strong data-i18n="phone">📞 Телефон</strong><p><a href="tel:+37127091212">+371 27091212</a></p></div>
@@ -223,23 +223,23 @@ footer{margin-top:20px;background:var(--black);color:#e7eee8;border-radius:18px;
 <script>
 const translations={
 ru:{
-priceDescription:"Наши клиенты уже убедились, что у нас можно приобрести автозапчасти по действительно выгодным ценам. Мы ценим доверие каждого покупателя и стараемся предлагать качественные детали и отличный сервис.",eyebrow:"Автозапчасти и обслуживание",heading:'Автозапчасти <span>AutoTrials</span>',heroText:"Магазин автозапчастей в Даугавпилсе. Помощь в подборе деталей для вашего автомобиля.",heroButton:"Написать в WhatsApp",heroRoute:"Построить маршрут",
+eyebrow:"Автозапчасти и обслуживание",heading:'Автозапчасти <span>AutoTrials</span>',heroText:"Магазин автозапчастей в Даугавпилсе. Помощь в подборе деталей для вашего автомобиля.",heroButton:"Написать в WhatsApp",heroRoute:"Построить маршрут",
 benefit1:"Широкий ассортимент",benefit2:"Помощь в подборе",benefit3:"Быстрая доставка",benefit4:"Выгодные цены",
-aboutTitle:"AutoTrials — автозапчасти в Даугавпилсе",intro:"Мы предлагаем автозапчасти и помощь в подборе необходимых деталей для вашего автомобиля. Принимаем заказы по телефону и через WhatsApp, Viber и Telegram. Обеспечиваем быструю обработку заказов и доставку в кратчайшие сроки.",slogan:"Цены, которые приятно удивляют!",
+aboutTitle:"AutoTrials — автозапчасти в Даугавпилсе",intro:"Мы предлагаем автозапчасти и помощь в подборе необходимых деталей для вашего автомобиля. Принимаем заказы по телефону и через WhatsApp, Viber и Telegram. Обеспечиваем быструю обработку заказов и доставку в кратчайшие сроки.",slogan:"Цены, которые приятно удивляют!",priceDescription:"Наши клиенты уже убедились, что у нас можно приобрести автозапчасти по действительно выгодным ценам. Мы ценим доверие каждого покупателя и стараемся предлагать качественные детали и отличный сервис.",
 address:"📍 Адрес",phone:"📞 Телефон",email:"✉️ Электронная почта",whatsapp:"Написать в WhatsApp",hours:"Время работы",monday:"Понедельник",tuesday:"Вторник",wednesday:"Среда",thursday:"Четверг",friday:"Пятница",saturday:"Суббота",sunday:"Воскресенье",closed:"Закрыто",
 findus:"Как нас найти",route:"Построить маршрут до магазина",maplink:"Открыть в Google Maps",reviewsTitle:"Отзывы клиентов",reviewsIntro:"Ваше мнение помогает нам становиться лучше.",reviewPlaceholder:"Ваш отзыв может быть здесь",reviewHint:"Добавьте настоящий отзыв клиента после получения его разрешения.",footerAbout:"Автозапчасти в Даугавпилсе. Помощь в подборе деталей, выгодные цены и быстрая доставка.",footerContacts:"Контакты",footerHours:"Время работы",footerSchedule:"Понедельник – пятница: 09:00–17:00<br>Суббота – воскресенье: закрыто",footerRoute:"Маршрут",copyright:"Все права защищены."
 },
 lv:{
-priceDescription:"Mūsu klienti jau ir pārliecinājušies, ka pie mums auto rezerves daļas var iegādāties par izdevīgām cenām. Mēs novērtējam katra klienta uzticību un cenšamies piedāvāt kvalitatīvas detaļas un lielisku servisu.",eyebrow:"Auto rezerves daļas un apkalpošana",heading:'Auto rezerves daļas <span>AutoTrials</span>',heroText:"Auto detaļu veikals Daugavpilī. Palīdzēsim izvēlēties nepieciešamās detaļas jūsu automašīnai.",heroButton:"Rakstīt WhatsApp",heroRoute:"Izveidot maršrutu",
+eyebrow:"Auto rezerves daļas un apkalpošana",heading:'Auto rezerves daļas <span>AutoTrials</span>',heroText:"Auto detaļu veikals Daugavpilī. Palīdzēsim izvēlēties nepieciešamās detaļas jūsu automašīnai.",heroButton:"Rakstīt WhatsApp",heroRoute:"Izveidot maršrutu",
 benefit1:"Plašs sortiments",benefit2:"Palīdzība izvēlē",benefit3:"Ātra piegāde",benefit4:"Izdevīgas cenas",
-aboutTitle:"AutoTrials — auto detaļas Daugavpilī",intro:"Piedāvājam auto detaļas un palīdzību nepieciešamo detaļu izvēlē jūsu automašīnai. Pasūtījumus pieņemam pa tālruni un WhatsApp, Viber un Telegram. Nodrošinām ātru pasūtījumu apstrādi un piegādi.",slogan:"Cenas, kas patīkami pārsteidz!",
+aboutTitle:"AutoTrials — auto detaļas Daugavpilī",intro:"Piedāvājam auto detaļas un palīdzību nepieciešamo detaļu izvēlē jūsu automašīnai. Pasūtījumus pieņemam pa tālruni un WhatsApp, Viber un Telegram. Nodrošinām ātru pasūtījumu apstrādi un piegādi.",slogan:"Cenas, kas patīkami pārsteidz!",priceDescription:"Mūsu klienti jau ir pārliecinājušies, ka pie mums auto rezerves daļas var iegādāties par izdevīgām cenām. Mēs novērtējam katra klienta uzticību un cenšamies piedāvāt kvalitatīvas detaļas un lielisku servisu.",
 address:"📍 Adrese",phone:"📞 Tālrunis",email:"✉️ E-pasts",whatsapp:"Rakstīt WhatsApp",hours:"Darba laiks",monday:"Pirmdiena",tuesday:"Otrdiena",wednesday:"Trešdiena",thursday:"Ceturtdiena",friday:"Piektdiena",saturday:"Sestdiena",sunday:"Svētdiena",closed:"Slēgts",
 findus:"Kā mūs atrast",route:"Izveidot maršrutu uz veikalu",maplink:"Atvērt Google Maps",reviewsTitle:"Klientu atsauksmes",reviewsIntro:"Jūsu viedoklis palīdz mums kļūt labākiem.",reviewPlaceholder:"Šeit var būt jūsu atsauksme",reviewHint:"Pievienojiet īstu klienta atsauksmi pēc viņa atļaujas saņemšanas.",footerAbout:"Auto detaļas Daugavpilī. Palīdzība detaļu izvēlē, izdevīgas cenas un ātra piegāde.",footerContacts:"Kontakti",footerHours:"Darba laiks",footerSchedule:"Pirmdiena – piektdiena: 09:00–17:00<br>Sestdiena – svētdiena: slēgts",footerRoute:"Maršruts",copyright:"Visas tiesības aizsargātas."
 },
 en:{
-priceDescription:"Our customers have already discovered that they can find auto parts at great prices with us. We value every customer's trust and strive to offer quality parts and excellent service.",eyebrow:"Auto parts and service",heading:'Auto Parts <span>AutoTrials</span>',heroText:"Auto parts shop in Daugavpils. We can help you find the right parts for your vehicle.",heroButton:"Message on WhatsApp",heroRoute:"Get directions",
+eyebrow:"Auto parts and service",heading:'Auto Parts <span>AutoTrials</span>',heroText:"Auto parts shop in Daugavpils. We can help you find the right parts for your vehicle.",heroButton:"Message on WhatsApp",heroRoute:"Get directions",
 benefit1:"Wide selection",benefit2:"Parts selection help",benefit3:"Fast delivery",benefit4:"Competitive prices",
-aboutTitle:"AutoTrials — auto parts in Daugavpils",intro:"We offer auto parts and help you find the right components for your vehicle. Orders are accepted by phone and through WhatsApp, Viber and Telegram. We provide fast order processing and delivery.",slogan:"Prices that pleasantly surprise!",
+aboutTitle:"AutoTrials — auto parts in Daugavpils",intro:"We offer auto parts and help you find the right components for your vehicle. Orders are accepted by phone and through WhatsApp, Viber and Telegram. We provide fast order processing and delivery.",slogan:"Prices that pleasantly surprise!",priceDescription:"Our customers have already discovered that they can find auto parts at great prices with us. We value every customer’s trust and strive to offer quality parts and excellent service.",
 address:"📍 Address",phone:"📞 Phone",email:"✉️ Email",whatsapp:"Message on WhatsApp",hours:"Opening hours",monday:"Monday",tuesday:"Tuesday",wednesday:"Wednesday",thursday:"Thursday",friday:"Friday",saturday:"Saturday",sunday:"Sunday",closed:"Closed",
 findus:"How to find us",route:"Get directions to the store",maplink:"Open in Google Maps",reviewsTitle:"Customer reviews",reviewsIntro:"Your feedback helps us improve.",reviewPlaceholder:"Your review could be here",reviewHint:"Add a genuine customer review after receiving their permission.",footerAbout:"Auto parts in Daugavpils. Help finding parts, competitive prices and fast delivery.",footerContacts:"Contacts",footerHours:"Opening hours",footerSchedule:"Monday – Friday: 09:00–17:00<br>Saturday – Sunday: closed",footerRoute:"Directions",copyright:"All rights reserved."
 }
