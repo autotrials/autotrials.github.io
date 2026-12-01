@@ -2,22 +2,59 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta name="google-site-verification" content="5191f_NkJ2R-l9qI07KgxFqINgBCXu7IYftYAslg0gU">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="5191f_NkJ2R-l9qI07KgxFqINgBCXu7IYftYAslg0gU">
 
 <title>AutoTrials — Автозапчасти в Даугавпилсе</title>
-<meta name="description" content="AutoTrials — магазин автозапчастей в Даугавпилсе. Выгодные цены, подбор запчастей и быстрая доставка.">
+<meta name="description" content="AutoTrials — магазин автозапчастей в Даугавпилсе. Выгодные цены, подбор автозапчастей и быстрая доставка.">
+<link rel="canonical" href="https://autotrials.github.io/">
+
 <meta name="application-name" content="AutoTrials">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="AutoTrials">
 <meta property="og:title" content="AutoTrials — Автозапчасти в Даугавпилсе">
 <meta property="og:description" content="Магазин автозапчастей в Даугавпилсе. Выгодные цены и помощь в подборе деталей.">
-<meta property="og:type" content="website">
+<meta property="og:url" content="https://autotrials.github.io/">
 <meta property="og:locale" content="ru_LV">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoPartsStore",
+  "name": "AutoTrials",
+  "url": "https://autotrials.github.io/",
+  "description": "Магазин автозапчастей в Даугавпилсе.",
+  "telephone": "+37127091212",
+  "email": "autotrialsd@inbox.lv",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Muitas iela 3E",
+    "addressLocality": "Daugavpils",
+    "addressCountry": "LV"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
+  ]
+}
+</script>
 
 <style>
 * { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
     margin: 0;
@@ -262,7 +299,6 @@ footer {
     }
 
     h1 { font-size: 22px; }
-
     .hours-row { font-size: 12px; }
 }
 </style>
@@ -316,11 +352,7 @@ AutoTrials — магазин автозапчастей в Даугавпилс
 
     <div class="detail">
         <strong data-i18n="email">✉️ Электронная почта</strong>
-        <p>
-            <a href="mailto:autotrialsd@inbox.lv">
-                autotrialsd@inbox.lv
-            </a>
-        </p>
+        <p><a href="mailto:autotrialsd@inbox.lv">autotrialsd@inbox.lv</a></p>
     </div>
 
 </div>
@@ -336,7 +368,6 @@ AutoTrials — магазин автозапчастей в Даугавпилс
 </div>
 
 <div class="opening-hours">
-
     <h2 data-i18n="hours">🕒 Время работы</h2>
 
     <div class="hours-row">
@@ -373,7 +404,6 @@ AutoTrials — магазин автозапчастей в Даугавпилс
         <span class="hours-day" data-i18n="sunday">Воскресенье</span>
         <span class="hours-time closed" data-i18n="closed">Закрыто</span>
     </div>
-
 </div>
 
 <h2 data-i18n="findus">Как нас найти</h2>
@@ -382,6 +412,7 @@ AutoTrials — магазин автозапчастей в Даугавпилс
     <iframe
         src="https://maps.google.com/maps?q=Muitas%20iela%203E%2C%20Daugavpils%2C%20Latvia&output=embed"
         loading="lazy"
+        title="AutoTrials location"
         allowfullscreen>
     </iframe>
 </div>
@@ -462,7 +493,7 @@ en: {
     intro: "AutoTrials is an auto parts shop in Daugavpils. We offer car parts and help you find the right components for your vehicle.",
     orders: "We accept orders by phone and through WhatsApp, Viber and Telegram. We provide fast order processing and delivery as quickly as possible.",
     slogan: "Prices that pleasantly surprise!",
-    prices: "Our customers have already discovered that our spare parts can cost less than those in major online stores. We strive to offer competitive prices without compromising on quality or service.",
+    prices: "Our customers have discovered that our spare parts can cost less than those in major online stores. We strive to offer competitive prices without compromising on quality or service.",
     address: "📍 Address",
     phone: "📞 Phone",
     email: "✉️ Email",
@@ -482,38 +513,39 @@ en: {
 
 };
 
+const pageTitles = {
+    ru: "AutoTrials — Автозапчасти в Даугавпилсе",
+    lv: "AutoTrials — Auto detaļas Daugavpilī",
+    en: "AutoTrials — Auto Parts in Daugavpils"
+};
+
+const pageDescriptions = {
+    ru: "AutoTrials — магазин автозапчастей в Даугавпилсе. Выгодные цены, подбор автозапчастей и быстрая доставка.",
+    lv: "AutoTrials — auto detaļu veikals Daugavpilī. Izdevīgas cenas, detaļu izvēle un ātra piegāde.",
+    en: "AutoTrials — auto parts shop in Daugavpils. Competitive prices, parts selection and fast delivery."
+};
+
 function changeLanguage(lang) {
     const dictionary = translations[lang];
-
     if (!dictionary) return;
 
     document.querySelectorAll("[data-i18n]").forEach(element => {
         const key = element.dataset.i18n;
-
         if (dictionary[key] !== undefined) {
             element.textContent = dictionary[key];
         }
     });
 
     document.documentElement.lang = lang;
-
-    const titles = {
-        ru: "AutoTrials — Автозапчасти в Даугавпилсе",
-        lv: "AutoTrials — Auto detaļas Daugavpilī",
-        en: "AutoTrials — Auto Parts in Daugavpils"
-    };
-
-    const descriptions = {
-        ru: "AutoTrials — магазин автозапчастей в Даугавпилсе. Выгодные цены, подбор запчастей и быстрая доставка.",
-        lv: "AutoTrials — auto detaļu veikals Daugavpilī. Izdevīgas cenas, detaļu izvēle un ātra piegāde.",
-        en: "AutoTrials — auto parts shop in Daugavpils. Competitive prices, parts selection and fast delivery."
-    };
-
-    document.title = titles[lang];
-    document.querySelector('meta[name="description"]').content = descriptions[lang];
+    document.title = pageTitles[lang];
+    document.querySelector('meta[name="description"]').content =
+        pageDescriptions[lang];
 
     document.querySelectorAll(".languages button").forEach(button => {
-        button.classList.toggle("active", button.dataset.lang === lang);
+        button.classList.toggle(
+            "active",
+            button.dataset.lang === lang
+        );
     });
 
     try {
@@ -521,13 +553,14 @@ function changeLanguage(lang) {
     } catch (error) {}
 }
 
-let savedLanguage = "ru";
+let initialLanguage = "ru";
 
 try {
-    savedLanguage = localStorage.getItem("autotrials-language") || "ru";
+    initialLanguage =
+        localStorage.getItem("autotrials-language") || "ru";
 } catch (error) {}
 
-changeLanguage(savedLanguage);
+changeLanguage(initialLanguage);
 </script>
 
 </body>
